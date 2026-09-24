@@ -87,3 +87,5 @@ npm run dev & sleep 5 && bash test/smoke.sh
 - [better-sqlite3](https://github.com/WiseLibs/better-sqlite3)
 - TypeScript
 - Docker
+
+<!-- qa 1366 clean change 2026-09-24T06:03:08Z -->
